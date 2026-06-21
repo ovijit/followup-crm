@@ -1,0 +1,2 @@
+touch .gitignore
+open -a "Visual Studio Code" .gitignore
